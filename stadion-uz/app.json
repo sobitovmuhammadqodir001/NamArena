@@ -2,6 +2,7 @@
   "expo": {
     "name": "NamArena",
     "slug": "namarena",
+    "owner": "namarena-muhammadqodir-2026",
     "scheme": "namarena",
     "version": "1.0.0",
     "orientation": "portrait",
@@ -13,7 +14,10 @@
     },
     "android": {
       "package": "uz.namarena.app",
-      "permissions": ["ACCESS_COARSE_LOCATION", "ACCESS_FINE_LOCATION"],
+      "permissions": [
+        "ACCESS_COARSE_LOCATION",
+        "ACCESS_FINE_LOCATION"
+      ],
       "adaptiveIcon": {
         "backgroundColor": "#D8D6D2",
         "foregroundImage": "./assets/android-icon-foreground.png"
@@ -26,6 +30,11 @@
     "plugins": [
       "expo-router",
       "expo-status-bar"
-    ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "3afee472-9b7e-444a-9087-e21977d043d0"
+      }
+    }
   }
 }

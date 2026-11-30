@@ -9,12 +9,16 @@ permissions:
 jobs:
   android:
     runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: stadion-uz
     steps:
       - uses: actions/checkout@v5
       - uses: actions/setup-node@v6
         with:
           node-version: 24
           cache: npm
+          cache-dependency-path: stadion-uz/package-lock.json
       - name: Install dependencies
         run: npm ci
       - name: Check source

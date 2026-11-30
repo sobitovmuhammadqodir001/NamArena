@@ -1,0 +1,11 @@
+{
+  "name": "NamArena",
+  "short_name": "NamArena",
+  "description": "Namangan futbol maydonlari xaritasi",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#D8D6D2",
+  "theme_color": "#D8D6D2",
+  "icons": [{ "src": "/namarena-icon.png", "sizes": "1254x1254", "type": "image/png", "purpose": "any" }]
+}
